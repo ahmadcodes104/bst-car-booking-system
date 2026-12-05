@@ -1,0 +1,5 @@
+bin/
+*.class
+.settings/
+Thumbs.db
+.DS_Store
