@@ -45,23 +45,26 @@ Implementing both makes the trade-offs concrete. A skewed tree, such as one buil
 ## 🏗️ Project Structure
 
 ```
-src/Binary Search Tree Implementation/semesterfinalproj/
-├── Main.java               # Entry point
-├── BookingSystem.java      # Console menu and user interaction
-├── TreeSelector.java       # Switches between the array and linked implementations
-├── CarNode.java            # Car record
-├── CustomerNode.java       # Customer record
-├── ArrayCarBST.java        # Array-based BST for cars
-├── LinkedCarBST.java       # Linked-node BST for cars
-├── ArrayCustomerBST.java   # Array-based BST for customers
-└── LinkedCustomerBST.java  # Linked-node BST for customers
+src/
+├── module-info.java
+└── Binary Search Tree Implementation/
+    └── semesterfinalproj/
+        ├── Main.java               # Entry point
+        ├── BookingSystem.java      # Console menu and user interaction
+        ├── TreeSelector.java       # Switches between the array and linked implementations
+        ├── CarNode.java            # Car record
+        ├── CustomerNode.java       # Customer record
+        ├── ArrayCarBST.java        # Array-based BST for cars
+        ├── LinkedCarBST.java       # Linked-node BST for cars
+        ├── ArrayCustomerBST.java   # Array-based BST for customers
+        └── LinkedCustomerBST.java  # Linked-node BST for customers
 ```
 
 ---
 
 ## 🚀 How to Run
 
-**Requirements:** Java 8 or higher
+**Requirements:** Java 9 or higher (the project uses a `module-info.java`)
 
 **Option 1: IDE**
 - **Eclipse:** File → Import → *Existing Projects into Workspace*, then select this folder
